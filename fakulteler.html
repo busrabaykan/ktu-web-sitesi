@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akademik Birimler & Program Bul | Karadeniz Teknik Üniversitesi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="img/ktu-logo.png" alt="KTÜ Logosu" class="brand-logo">
+                <div class="brand-text">
+                    <strong>KARADENİZ TEKNİK</strong>
+                    <span>ÜNİVERSİTESİ • 1955</span>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">☰</button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li class="has-dropdown">
+                        <a href="tarihce.html">Kurumsal ▾</a>
+                        <ul class="dropdown">
+                            <li><a href="tarihce.html#tarihce">Tarihçe</a></li>
+                            <li><a href="tarihce.html#misyon">Misyon & Vizyon</a></li>
+                            <li><a href="tarihce.html#yonetim">Yerleşkeler</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="fakulteler.html" class="active">Akademik Birimler</a></li>
+                    <li><a href="iletisim.html">İletişim & SSS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="breadcrumb">Ana Sayfa / Akademik Birimler</span>
+                <h1>Fakülteler ve Programını Bul</h1>
+                <p>İlgi alanına veya fakülte adına göre KTÜ bünyesindeki akademik birimleri filtreleyin</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="filter-bar">
+                    <input type="text" id="facultySearch" placeholder="Bölüm veya fakülte ara (örn: Yönetim Bilişim, Bilgisayar, Tıp)..." aria-label="Fakülte veya bölüm ara">
+                    <div class="filter-buttons" id="filterButtons">
+                        <button class="filter-btn active" data-category="all">Tümü (12)</button>
+                        <button class="filter-btn" data-category="muhendislik">Mühendislik & Fen</button>
+                        <button class="filter-btn" data-category="sosyal">İktisadi, İdari & Sosyal</button>
+                        <button class="filter-btn" data-category="saglik">Sağlık Bilimleri</button>
+                    </div>
+                </div>
+
+                <p class="result-count" id="resultCount">12 fakülte listeleniyor.</p>
+
+                <div class="faculty-grid" id="facultyGrid">
+                    <article class="faculty-card" data-category="sosyal">
+                        <span class="badge">İktisadi, İdari & Sosyal</span>
+                        <h3>İktisadi ve İdari Bilimler Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Yönetim Bilişim Sistemleri, İşletme, İktisat, Maliye, Uluslararası İlişkiler, Ekonometri.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="muhendislik">
+                        <span class="badge">Mühendislik & Fen</span>
+                        <h3>Mühendislik Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Bilgisayar Müh., Yazılım Müh., Elektrik-Elektronik Müh., İnşaat Müh., Makine Müh., Endüstri Müh.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="muhendislik">
+                        <span class="badge">Mühendislik & Fen</span>
+                        <h3>Fen Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Matematik, Fizik, Kimya, Biyoloji, İstatistik ve Bilgisayar Bilimleri, Moleküler Biyoloji ve Genetik.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="saglik">
+                        <span class="badge">Sağlık Bilimleri</span>
+                        <h3>Tıp Fakültesi</h3>
+                        <p><strong>Birimler:</strong> Dahili Tıp Bilimleri, Cerrahi Tıp Bilimleri, Temel Tıp Bilimleri ve Farabi Hastanesi uygulama birimleri.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="saglik">
+                        <span class="badge">Sağlık Bilimleri</span>
+                        <h3>Diş Hekimliği Fakültesi</h3>
+                        <p><strong>Birimler:</strong> Ağız, Diş ve Çene Cerrahisi, Ortodonti, Protetik Diş Tedavisi, Endodonti ve Periodontoloji.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="saglik">
+                        <span class="badge">Sağlık Bilimleri</span>
+                        <h3>Sağlık Bilimleri Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Hemşirelik, Fizyoterapi ve Rehabilitasyon, Beslenme ve Diyetetik, Sağlık Yönetimi.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="saglik">
+                        <span class="badge">Sağlık Bilimleri</span>
+                        <h3>Eczacılık Fakültesi</h3>
+                        <p><strong>Birimler:</strong> Temel Eczacılık Bilimleri, Eczacılık Meslek Bilimleri ve Eczacılık Teknolojisi.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="muhendislik">
+                        <span class="badge">Mühendislik & Fen</span>
+                        <h3>Mimarlık Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Mimarlık, İç Mimarlık, Şehir ve Bölge Planlama.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="muhendislik">
+                        <span class="badge">Mühendislik & Fen</span>
+                        <h3>Orman Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Orman Mühendisliği, Orman Endüstri Mühendisliği, Peyzaj Mimarlığı, Yaban Hayatı Ekolojisi.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="muhendislik">
+                        <span class="badge">Mühendislik & Fen</span>
+                        <h3>Sürmene Deniz Bilimleri Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Deniz Ulaştırma İşletme Mühendisliği, Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Balıkçılık Teknolojisi.</p>
+                        <span class="campus-tag">📍 Sürmene Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="sosyal">
+                        <span class="badge">İktisadi, İdari & Sosyal</span>
+                        <h3>Edebiyat Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Türk Dili ve Edebiyatı, Tarih, İngiliz Dili ve Edebiyatı, Psikoloji, Sosyoloji, Rus Dili ve Edebiyatı.</p>
+                        <span class="campus-tag">📍 Kanuni Kampüsü</span>
+                    </article>
+
+                    <article class="faculty-card" data-category="sosyal">
+                        <span class="badge">İktisadi, İdari & Sosyal</span>
+                        <h3>Fatih Eğitim Fakültesi</h3>
+                        <p><strong>Öne Çıkan Bölümler:</strong> Bilgisayar ve Öğretim Teknolojileri Eğitimi, Matematik ve Fen Bilimleri Eğitimi, Özel Eğitim.</p>
+                        <span class="campus-tag">📍 Fatih Kampüsü</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Karadeniz Teknik Üniversitesi</h3>
+                <p>20 Mayıs 1955 tarihinde 6594 sayılı kanunla kurulan köklü devlet üniversitesi.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Hızlı Bağlantılar</h4>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="tarihce.html">Kurumsal Tarihçe</a></li>
+                    <li><a href="fakulteler.html">Fakülteler & Programlar</a></li>
+                    <li><a href="iletisim.html">İletişim & SSS</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>İletişim Bilgileri</h4>
+                <p>📍 Üniversite Mah. Kanuni Kampüsü 61080 Ortahisar / TRABZON</p>
+                <p>📞 +90 (462) 377 30 00</p>
+                <p>✉️ bilgi@ktu.edu.tr</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Karadeniz Teknik Üniversitesi — Hazırlayanlar: Büşra Baykan, Ulaş Çalışkan, Gülten Birinci</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
